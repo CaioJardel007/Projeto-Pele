@@ -27,24 +27,24 @@ header {
     border-radius: 10px;
     box-shadow: 3px 3px 10px black;
 }
-hr{
-    border: 1px solid #296C9F;
-}
+
 p{
     font-size: 25px;
     font-style: italic;
     text-align: center;
+    margin: 7px;
+    padding: 0px;
 }
 
 fieldset{
-    margin: 0 auto;
+    margin: 20px auto;
     width: 500px;
     height: 650px;
     border-radius: 20px;
     padding: 15px;
-    margin: 20px;
     border: 3px solid #296C9F;
     cursor: pointer;
+    box-sizing: border-box;
 }
 fieldset:hover {
     width: 800px;
@@ -101,7 +101,6 @@ footer{
     background-color: white;
     margin-top: auto;
     width: 100%;
-    
 }
 p{
     margin: 7px;
@@ -114,4 +113,104 @@ a{
 }
 a:hover{
     text-decoration: underline;
+}
+
+/* CELULAR - até 480px */
+@media (max-width: 480px){
+    h1{
+        font-size: 20px;
+    }
+    h3{
+        font-size: 17px;
+    }
+    p{
+        font-size: 16px;
+        
+    }
+    #img1{
+        width: 280px;
+        height: 210px;
+    }
+    .div1{
+        width: 290px;
+        height: 220px;
+    }
+    fieldset{
+        width: 290px;
+        height: auto;
+        margin: 10px auto;
+        padding: 10px;
+    }
+    fieldset:hover {
+        width: 290px;
+    }
+    fieldset:hover .imgs {
+        width: 120px;
+        height: 120px;
+        margin: 50px auto;
+    }
+    .div2{
+        flex-direction: column;
+    }
+    .imgs{
+        width: 250px;
+        height: 200px;
+        margin: 50px auto;
+    }
+    legend{
+        font-size: 14px;
+    }
+    fieldset:hover li {
+        font-size: 14px;
+    }
+}
+
+/* TABLET - 481px até 1024px */
+@media (min-width: 481px) and (max-width: 1024px){
+    h1{
+        font-size: 24px;
+    }
+    h3{
+        font-size: 20px;
+    }
+    p{
+        font-size: 18px;
+    }
+    #img1{
+        width: 450px;
+        height: 340px;
+    }
+    .div1{
+        width: 470px;
+        height: 360px;
+    }
+    fieldset{
+        width: 400px;
+        height: 550px;
+    }
+    fieldset:hover {
+        width: 600px;
+    }
+    fieldset:hover .imgs {
+        width: 150px;
+        height: 150px;
+    }
+    .imgs{
+        width: 300px;
+        height: 250px;
+        margin: 80px auto;
+    }
+    legend{
+        font-size: 16px;
+    }
+}
+
+/* DESKTOP - 1025px ou mais */
+@media (min-width: 1025px){
+    h1{
+        font-size: 28px;
+    }
+    h3{
+        font-size: 22px;
+    }
 }
