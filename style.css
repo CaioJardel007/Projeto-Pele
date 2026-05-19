@@ -143,9 +143,10 @@ a:hover{
     }
     fieldset:hover {
         width: 290px;
+        height: 820px;
     }
     fieldset:hover .imgs {
-        width: 120px;
+        width: 170px;
         height: 120px;
         margin: 50px auto;
     }
@@ -162,55 +163,8 @@ a:hover{
     }
     fieldset:hover li {
         font-size: 14px;
+        
     }
+    
 }
 
-/* TABLET - 481px até 1024px */
-@media (min-width: 481px) and (max-width: 1024px){
-    h1{
-        font-size: 24px;
-    }
-    h3{
-        font-size: 20px;
-    }
-    p{
-        font-size: 18px;
-    }
-    #img1{
-        width: 450px;
-        height: 340px;
-    }
-    .div1{
-        width: 470px;
-        height: 360px;
-    }
-    fieldset{
-        width: 400px;
-        height: 550px;
-    }
-    fieldset:hover {
-        width: 600px;
-    }
-    fieldset:hover .imgs {
-        width: 150px;
-        height: 150px;
-    }
-    .imgs{
-        width: 300px;
-        height: 250px;
-        margin: 80px auto;
-    }
-    legend{
-        font-size: 16px;
-    }
-}
-
-/* DESKTOP - 1025px ou mais */
-@media (min-width: 1025px){
-    h1{
-        font-size: 28px;
-    }
-    h3{
-        font-size: 22px;
-    }
-}
