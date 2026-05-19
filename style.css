@@ -35,11 +35,14 @@ p{
     margin: 7px;
     padding: 0px;
 }
-
+.pnone, .pnone2{
+    color: red;
+    font-weight: bolder;
+}
 fieldset{
     margin: 20px auto;
     width: 500px;
-    height: 650px;
+    height: 670px;
     border-radius: 20px;
     padding: 15px;
     border: 3px solid #296C9F;
@@ -48,7 +51,7 @@ fieldset{
 }
 fieldset:hover {
     width: 800px;
-    height: 650px;
+    height: auto;
     background-color: #296C9F;
     border: 3px solid white;
     transition: 0.7s;
@@ -125,7 +128,9 @@ a:hover{
     }
     p{
         font-size: 16px;
-        
+    }
+    .pnone2{
+        display: none;
     }
     #img1{
         width: 280px;
@@ -136,14 +141,14 @@ a:hover{
         height: 220px;
     }
     fieldset{
-        width: 290px;
+        width: 310px;
         height: auto;
         margin: 10px auto;
         padding: 10px;
     }
     fieldset:hover {
-        width: 290px;
-        height: 820px;
+        width: 310px;
+        height: auto;
     }
     fieldset:hover .imgs {
         width: 170px;
@@ -165,6 +170,82 @@ a:hover{
         font-size: 14px;
         
     }
+    ul{
+    padding-left: 15px;
+    }
     
 }
+/* TABLET - 481px até 1024px */
+@media (min-width: 481px) and (max-width: 1024px){
+    h1{
+        font-size: 40px;
+    }
+    h3{
+        font-size: 25px;
+    }
+    p{
+        font-size: 22px;
+    }
+    .pnone2{
+        display: none;
+    }
+    #img1{
+        width: 450px;
+        height: 340px;
+    }
+    .div1{
+        width: 470px;
+        height: 360px;
+    }
+    fieldset{
+        width: 700px;
+        height: 550px;
+    }
+    fieldset:hover {
+        width: 700px;
+        height: auto;
+    }
+    fieldset:hover .imgs {
+        width: 150px;
+        height: 150px;
+    }
+    .imgs{
+        width: 500px;
+        height: 350px;
+        margin: 80px auto;
+    }
+    legend{
+        font-size: 16px;
+    }
+    .div2{
+        flex-direction: column;
+    }
+    ul{
+        padding-left: 15px;
+    }
+}
 
+/* DESKTOP - 1025px ou mais */
+@media (min-width: 1025px) and (max-width: 1280px){
+    .div2{
+        flex-direction: column;
+    }
+    ul{
+        padding-left: 15px;
+    }
+}
+
+@media (min-width: 1025px){
+    h1{
+        font-size: 28px;
+    }
+    h3{
+        font-size: 22px;
+    }
+    p{
+        font-size: 25px;
+    }
+    .pnone{
+        display: none;
+    }
+}
